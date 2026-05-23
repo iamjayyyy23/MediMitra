@@ -4,14 +4,15 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'images.unsplash.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'i.pravatar.cc',
+        hostname: 'randomuser.me',
       },
     ],
   },
+  experimental: {
+    allowedOrigins: ['my-app.com', '*.my-app.com'],
+  },
+  // We'll also add it top-level just in case depending on the exact next.js patch version
+  allowedDevOrigins: ['192.168.1.5', '0.0.0.0'],
 };
 
 export default nextConfig;

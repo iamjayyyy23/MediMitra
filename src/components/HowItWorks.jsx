@@ -2,20 +2,24 @@
 
 import { motion } from "framer-motion";
 import { FiUserPlus, FiSearch, FiCalendar } from "react-icons/fi";
+import { MdOutlineEventAvailable } from "react-icons/md";
+import { HiSparkles } from "react-icons/hi2";
+
+
 
 const steps = [
   {
-    icon: FiUserPlus,
+    icon: FiSearch,
     title: "1. Enter Symptoms",
     description: "Tell MediMitra AI how you are feeling in English or Bengali. Our AI analyzes your inputs instantly."
   },
   {
-    icon: FiSearch,
+    icon: HiSparkles,
     title: "2. AI Recommends",
     description: "Receive personalized diagnostic recommendations and a list of the best specialists for your needs."
   },
   {
-    icon: FiCalendar,
+    icon:MdOutlineEventAvailable,
     title: "3. Book Appointment",
     description: "Choose from verified doctors nearby, view their availability, and book your visit seamlessly."
   }

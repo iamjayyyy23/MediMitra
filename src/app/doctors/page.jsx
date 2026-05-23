@@ -92,7 +92,7 @@ export default function DoctorsPage() {
                     Book Appointment
                   </button>
                   <button className="w-full border border-border py-3 rounded-xl text-sm font-semibold hover:bg-white/5 transition-colors text-slate-400">
-                    View Profile
+                    Quick View
                   </button>
                 </div>
               </motion.div>

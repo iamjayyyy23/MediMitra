@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark mode is default for this futuristic theme */
+  --background: #020617; /* slate-950 */
+  --foreground: #f8fafc; /* slate-50 */
+  
+  /* Primary: Cyan / Electric Blue */
+  --primary: #06b6d4; /* cyan-500 */
+  --primary-foreground: #020617;
+  
+  /* Secondary: Deep Blue / Slate */
+  --secondary: #0f172a; /* slate-900 */
+  --secondary-foreground: #38bdf8; /* sky-400 */
+
+  /* Accent: Glow effects */
+  --accent: #22d3ee; /* cyan-400 */
+  --accent-foreground: #020617;
+
+  --muted: #0f172a;
+  --muted-foreground: #94a3b8; /* slate-400 */
+  
+  /* Glassmorphism card backgrounds */
+  --card: rgba(15, 23, 42, 0.6); /* slate-900 with opacity */
+  --card-foreground: #f8fafc;
+
+  --border: rgba(30, 41, 59, 0.5); /* slate-800 with opacity */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-border: var(--border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --animate-fade-in-up: fade-in-up 0.6s ease-out forwards;
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  scroll-behavior: smooth;
+  /* Subtle background gradient to prevent pure flat black */
+  background-image: radial-gradient(circle at 50% 0%, #0a1329 0%, #020617 100%);
+  background-attachment: fixed;
+}
+
+/* Custom Scrollbar for Webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 41, 59, 0.8); /* slate-800 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(30, 41, 59, 0.8) var(--background);
+}
+
+/* For inner components like the symptom checker text area */
+.styled-scrollbars::-webkit-scrollbar-track {
+  background: transparent;
+}
+.styled-scrollbars {
+  scrollbar-color: rgba(30, 41, 59, 0.8) transparent;
+}
+
+/* Hide scrollbars for sliders/carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+}
+div.no-scrollbar {
+  scrollbar-width: none !important;
+}

@@ -51,7 +51,7 @@ export default function Hero() {
               className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
             >
               <button className="w-full sm:w-auto bg-primary text-primary-foreground px-8 py-4 rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-primary/90 transition-all transform hover:scale-105">
-                Check Diagnosis
+                Start Diagnosis
                 <FaStethoscope className="w-5 h-5" />
               </button>
               <button className="w-full sm:w-auto border border-border px-8 py-4 rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-white/5 transition-all">
